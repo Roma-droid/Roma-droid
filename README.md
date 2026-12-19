@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-I`m Roma I like a Github
+I`m Roma and I like a Github
